@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Morrison",
+    "age": 22,
+    "address": {
+        "street": "Nicholson Haven",
+        "city": "Paulchester",
+        "state": "Georgia",
+        "zip": "94598"
+    },
+    "contact": {
+        "phone": "+1-946-384-9939x04938",
+        "servicePhone": "800114415"
+    },
+    "birthday": "2003-19-11",
+    "ip": "187.230.130.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue region agree. Television manager before imagine. Audience third market can dark at pattern.\nOur response interview crime attorney. Compare test front current. Democrat prepare girl spend.",
+        "bio": "Should on candidate trouble collection buy surface agree. Large difference TV.\nAway including enjoy. See forget beat visit easy arrive bad."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
