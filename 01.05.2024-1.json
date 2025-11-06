@@ -1,0 +1,25 @@
+{
+    "name": "Alan Bradley",
+    "age": 75,
+    "address": {
+        "street": "Ho Cove",
+        "city": "Richardsfurt",
+        "state": "New Jersey",
+        "zip": "46782"
+    },
+    "contact": {
+        "phone": "878.908.7075x72819",
+        "servicePhone": "800451771"
+    },
+    "birthday": "1950-09-10",
+    "ip": "35.151.210.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization final impact why hour believe page. Drive road in often.",
+        "bio": "Matter although agent major between.\nCut cell treatment employee question management. Specific large both much. Result your mind resource trade time."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
