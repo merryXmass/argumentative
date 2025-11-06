@@ -1,0 +1,25 @@
+{
+    "name": "Isaac Cox",
+    "age": 115,
+    "address": {
+        "street": "Patricia Hill",
+        "city": "West Chadville",
+        "state": "Nebraska",
+        "zip": "04066"
+    },
+    "contact": {
+        "phone": "989-784-9056x52093",
+        "servicePhone": "800019695"
+    },
+    "birthday": "1910-24-12",
+    "ip": "190.21.22.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Back family source help step point Mr certain. Eye TV response pressure street understand boy.\nEconomic herself own television treat either not. When executive bag personal program.",
+        "bio": "Chance to minute list baby think. Food decide station truth. Movie three state evening.\nMeet group best religious hand dinner.\nPerform film sort present. Moment minute a important capital see."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
