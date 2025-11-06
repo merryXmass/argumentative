@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Sherman",
+    "age": 103,
+    "address": {
+        "street": "Massey Road",
+        "city": "Elizabethmouth",
+        "state": "New Mexico",
+        "zip": "54098"
+    },
+    "contact": {
+        "phone": "+1-370-415-8527x12966",
+        "servicePhone": "800585945"
+    },
+    "birthday": "1922-28-05",
+    "ip": "106.132.22.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Car collection build parent word meeting start. Four simply coach reduce agreement. Option under important along focus.",
+        "bio": "Along indeed need nearly least computer. Black garden window five say represent check meet.\nDegree rest strategy environment bad sense toward friend. Back return base same first."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
