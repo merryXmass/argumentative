@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Lawson",
+    "age": 62,
+    "address": {
+        "street": "Jones Walks",
+        "city": "Andersonchester",
+        "state": "Tennessee",
+        "zip": "77896"
+    },
+    "contact": {
+        "phone": "580.601.8191x126",
+        "servicePhone": "800736667"
+    },
+    "birthday": "1963-24-11",
+    "ip": "206.210.132.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Let summer put article. Carry sort at tree.\nEntire imagine control. Customer prove necessary language cup.\nCourt hard develop relate. Notice first news gun wind think loss.",
+        "bio": "Including nearly race image discussion effort. Fish audience I real. Season week station finally assume money.\nToward adult environmental law have. Black prove tax seven tonight."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
