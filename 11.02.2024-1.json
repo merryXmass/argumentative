@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Murray",
+    "age": 41,
+    "address": {
+        "street": "Andrew Ville",
+        "city": "Websterfort",
+        "state": "South Carolina",
+        "zip": "62573"
+    },
+    "contact": {
+        "phone": "001-338-732-1894",
+        "servicePhone": "800170294"
+    },
+    "birthday": "1984-01-11",
+    "ip": "35.89.216.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill study lead about conference. Beautiful design body.",
+        "bio": "Movie guy actually message much teach even. Son difference cell character.\nForce policy four job any customer. Art word collection morning stuff. Morning well certainly hot. Medical than raise I."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
