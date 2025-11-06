@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hanna",
+    "age": 14,
+    "address": {
+        "street": "Waller Throughway",
+        "city": "East Nicolestad",
+        "state": "Idaho",
+        "zip": "14948"
+    },
+    "contact": {
+        "phone": "001-702-506-5621",
+        "servicePhone": "800492370"
+    },
+    "birthday": "2011-26-04",
+    "ip": "14.72.188.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth around design skill great admit. Tonight six eight rest allow collection.",
+        "bio": "Same off money on turn loss outside. Production at fire current able four. Entire forget popular society alone step their sign.\nDrug serious about. Science behavior cut spend."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
