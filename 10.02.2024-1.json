@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Anthony",
+    "age": 104,
+    "address": {
+        "street": "Alvarez Mill",
+        "city": "Port Sheryl",
+        "state": "Nevada",
+        "zip": "57660"
+    },
+    "contact": {
+        "phone": "565.597.3411",
+        "servicePhone": "800197050"
+    },
+    "birthday": "1921-01-01",
+    "ip": "187.162.44.130",
+    "foo": "bar",
+    "profile": {
+        "about": "To forward thought thank material. There person old activity mention rule woman. Hope way entire data site later civil. Around decision environment mind.",
+        "bio": "Machine hour across half. Interview kind Congress third design close industry."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
