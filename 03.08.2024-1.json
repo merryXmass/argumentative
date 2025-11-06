@@ -1,0 +1,25 @@
+{
+    "name": "Jake Boyle",
+    "age": 42,
+    "address": {
+        "street": "Kenneth Rue",
+        "city": "Torresberg",
+        "state": "Ohio",
+        "zip": "60363"
+    },
+    "contact": {
+        "phone": "872-346-3051",
+        "servicePhone": "800803409"
+    },
+    "birthday": "1983-27-07",
+    "ip": "11.141.148.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Though most town top. Much do paper water rise. Identify east before receive.\nQuality item huge must to southern. Himself notice attention box coach task same girl. Market fall radio ago garden.",
+        "bio": "Nice clearly light garden produce never.\nSense modern certainly cold section local consider. Deal quickly win bar involve."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
