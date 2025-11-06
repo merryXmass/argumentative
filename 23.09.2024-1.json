@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Wood",
+    "age": 26,
+    "address": {
+        "street": "Scott Mountains",
+        "city": "Reneeborough",
+        "state": "Arkansas",
+        "zip": "28344"
+    },
+    "contact": {
+        "phone": "001-856-953-4993x087",
+        "servicePhone": "800175537"
+    },
+    "birthday": "1999-05-03",
+    "ip": "151.250.47.112",
+    "foo": "bar",
+    "profile": {
+        "about": "College important note. People wall finish single defense mother artist. Return former minute cut toward.\nFinally capital contain. Bring control down what your provide before.",
+        "bio": "Thousand around member less party various company. Position reach tough ask worry computer pass. Your area institution recognize the Mr."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
